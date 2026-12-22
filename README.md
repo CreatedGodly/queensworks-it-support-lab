@@ -6,10 +6,6 @@ This simulated service desk combines a four-VM VirtualBox network with Microsoft
 
 [Network investigation](docs/network-investigation.md) · [Access review](docs/access-review.md) · [Service desk report](reporting/reports/service_desk_report.md) · [Python source](reporting/ticket_report.py)
 
-## Lab accomplishments
-
-![Tools and skills demonstrated across networking, identity, service desk and automation](docs/tools-and-skills.svg)
-
 ## Lab Parts
 
 | Lab Part | Skills Covered |
@@ -25,6 +21,10 @@ This simulated service desk combines a four-VM VirtualBox network with Microsoft
 ![QueensWorks network with two Windows 11 clients, a shared router and a web server in Jamaica](docs/queensworks-network.svg)
 
 The router provides DNS and DHCP on both internal networks. Hosting the portal in Jamaica gives the LIC workstation a cross-site service to test. Microsoft Entra ID and Jira are cloud services outside the four-VM topology.
+
+## Lab accomplishments
+
+![Tools and skills demonstrated across networking, identity, service desk and automation](docs/tools-and-skills.svg)
 
 ## Case notes
 
