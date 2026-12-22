@@ -14,6 +14,8 @@ project = QW ORDER BY key ASC
 
 I checked that QW-1 through QW-8 were present before exporting to CSV. For a repeat export, include issue type, key, summary, priority, status, created and resolved timestamps, all **Relates** fields and both SLA fields. Keep private exports outside the public repository.
 
+![Jira query returns eight work items in key order](../evidence/query.webp)
+
 ## 2. Prepare the Python project
 
 I used Python 3.14.7 and VS Code. In the original lab, the script, data and reports were under `Z:\QueensWorksLab\Python`. The repository uses `reporting/` for the same layout. From the extracted repository root, run the following in PowerShell.
@@ -25,6 +27,15 @@ python .\reporting\ticket_report.py
 ~~~
 
 The script uses the Python standard library. No Jira credentials or live connection are required.
+
+<details>
+<summary>Check the input path before processing the export</summary>
+
+I tested the CSV path relative to the script first. This separated missing-file errors from any later problems reading Jira columns.
+
+![VS Code terminal confirms the script found the Jira CSV](../evidence/data-path.webp)
+
+</details>
 
 ## 3. Build the analysis
 
@@ -47,6 +58,14 @@ Follow the [script](../../reporting/ticket_report.py) from top to bottom.
 | Resolution rate | 62.5% |
 | Mean / median elapsed time | 2 h 24 min 24 s / 1 h 28 min |
 | Longest / shortest | QW-1 at 7 h 22 min / QW-8 at 15 min |
+
+I checked the incident groups against the links in QW-2. The script grouped the six LIC reports together and kept the phone replacement incident separate.
+
+![Seven incident reports grouped into two investigations](../evidence/correlation.png)
+
+The final run printed the exported SLA values and the path to the Markdown report. I kept SLA compliance unverified because the exported values alone did not establish whether each target was met.
+
+![Terminal shows SLA fields and the saved service desk report path](../evidence/report.png)
 
 ## 5. Test export changes safely
 

@@ -17,6 +17,15 @@ In Oracle VirtualBox, create each guest with **New**, select its installation me
 | QW-JAM-PC01 | Jamaica Windows 11 client | 4 GB | 2 |
 | QW-LIC-PC01 | LIC Windows 11 client | 4 GB | 2 |
 
+<details>
+<summary>Router resources and installation media before connecting the offices</summary>
+
+I attached the Alpine Linux image to QW-RTR01. The Oracle Linux label identifies the VirtualBox profile. The optical drive shows the installer I used.
+
+![Router VM with 512 MB RAM and Alpine installation media](../evidence/router-vm.webp)
+
+</details>
+
 ## 2. Connect the adapters
 
 With each VM powered off, open **Settings → Network**. Enable the adapters below. For each **Internal Network** adapter, enter the exact network name. A matching name puts the adapters on the same virtual network.
@@ -28,7 +37,13 @@ With each VM powered off, open **Settings → Network**. Enable the adapters bel
 | QW-JAM-PC01 | QW-Jamaica | Off | Off |
 | QW-LIC-PC01 | QW-LIC | Off | Off |
 
-Only the router uses the VirtualBox NAT adapter. A second NAT adapter on a workstation would give it another path that could bypass the network under test.
+In the finished network, only the router uses the VirtualBox NAT adapter. A second NAT adapter on a workstation would give it another path that could bypass the network under test.
+
+I checked the network names and the virtual cable on each router adapter before assigning addresses.
+
+| Adapter 2 · Jamaica | Adapter 3 · LIC |
+| --- | --- |
+| ![Adapter 2 connected to QW-Jamaica](../evidence/jamaica-adapter.webp) | ![Adapter 3 connected to QW-LIC](../evidence/lic-adapter.webp) |
 
 ## 3. Assign router addresses
 
@@ -48,6 +63,10 @@ Enable IPv4 forwarding on the router. Check the running state and routing table 
 cat /proc/sys/net/ipv4/ip_forward
 ip route
 ~~~
+
+I repeated these checks during the later connectivity investigation. The router could list its routes, but neither firewall command was available to inspect NAT rules.
+
+![IPv4 forwarding enabled and separate routes for both office subnets](../evidence/routing.png)
 
 **Checkpoint** — The first command returned `1`. The route table showed the default route through 10.0.2.2 and dedicated routes to 10.50.10.0/24 on eth1 and 10.50.20.0/24 on eth2. The next part tests the complete path with the portal.
 

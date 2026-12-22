@@ -22,25 +22,40 @@ dhcp-option=tag:lic,6,10.50.20.1
 
 The tags keep the settings separate. Option 3 supplies the gateway and option 6 supplies DNS. Both pools issue eight-hour leases.
 
-## 2. Set up the portal
+## 2. Validate and start dnsmasq
 
-1. Assign QW-WEB01 the address `10.50.10.10/24` on QW-Jamaica. Use `10.50.10.1` as the gateway so the server can reply to LIC.
-2. Serve an HTTP landing page headed **QueensWorks Employee Portal**. I included employee resources, the two locations and the server name **QW-WEB01** so I could identify the responding host.
-3. Point `portal.queensworks.test` to `10.50.10.10`. One way to reproduce the recorded mapping is to add the following entry to the router's `/etc/hosts` when dnsmasq reads that file. The screenshots verify the lookup result but do not identify the original record file.
+I ran `dnsmasq --test` before serving leases. It flagged errors on lines 6 and 9. I corrected the entries, removed the duplicate line and repeated the check until it returned `syntax check OK`.
 
-~~~text
-10.50.10.10 portal.queensworks.test
-~~~
+![Configuration corrections and successful dnsmasq syntax test](../evidence/dnsmasq-check.png)
 
-## 3. Validate the service
+I started dnsmasq, enabled it for future boots and confirmed its running state with OpenRC.
 
-~~~sh
-dnsmasq --test
-rc-service dnsmasq restart
-rc-service dnsmasq status
-~~~
+![OpenRC adds dnsmasq to the default runlevel and reports it started](../evidence/dnsmasq-start.png)
 
-I corrected configuration typos before restarting. Continue only after the syntax check succeeds. The final status should show `started`.
+## 3. Serve the portal and publish its name
+
+I assigned QW-WEB01 the static address `10.50.10.10/24` on QW-Jamaica. I used a temporary NAT adapter for installation, then kept only the office adapter for testing.
+
+<details>
+<summary>Install and start the web server</summary>
+
+I installed nginx with `apk add nginx` and confirmed version 1.30.9 with `nginx -v`. I then started the service and enabled it at boot.
+
+![Package installation and nginx version 1.30.9](../evidence/nginx-start.png)
+
+</details>
+
+I created the landing page in `/var/www/queensworks` and reloaded nginx. Fetching it by IP let me verify the page content independently of DNS. The response identified QW-WEB01.
+
+![Local HTTP request returns the employee portal HTML](../evidence/local-http.webp)
+
+I added the portal name to `/etc/hosts` on QW-RTR01 for dnsmasq to serve. I read the file back to check the spelling and address, then restarted dnsmasq.
+
+![Router hosts file maps portal.queensworks.test to 10.50.10.10](../evidence/hosts.png)
+
+To send replies to LIC, QW-WEB01 needed a route off its own subnet. I set its default gateway to `10.50.10.1` and confirmed all four pings to the LIC gateway returned.
+
+![Web server default route and successful ping to 10.50.20.1](../evidence/return-route.png)
 
 ## 4. Check both Windows clients
 
@@ -56,7 +71,9 @@ nslookup portal.queensworks.test
 | Jamaica | 10.50.10.192 | 10.50.10.1 | 10.50.10.10 |
 | LIC | 10.50.20.150 | 10.50.20.1 | 10.50.10.10 |
 
-The LIC values are from the post-repair check. A different lease within the correct pool is valid.
+A different lease within the correct pool is valid. Before introducing the fault, I confirmed LIC could reach the server by IP and resolve its name through 10.50.20.1.
+
+![LIC reaches the Jamaica server and resolves the portal to 10.50.10.10](../evidence/lic-baseline.webp)
 
 ## 5. Preserve a recovery point
 
