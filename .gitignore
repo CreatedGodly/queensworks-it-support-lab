@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.vdi
+*.vmdk
+*.vbox*
+*.iso
+*.ova
+*.csv
+!reporting/data/queensworks_tickets.csv

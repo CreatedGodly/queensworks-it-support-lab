@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="784" viewBox="0 0 1280 784" role="img" aria-labelledby="title desc">
+<title id="title">QueensWorks | Two-site network architecture</title>
+<desc id="desc">VirtualBox NAT connects to QW-RTR01 on eth0. The router provides DHCP and DNS to Jamaica on eth1 and Long Island City on eth2. Both Windows clients reached the portal in Jamaica.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#132d44;font-size:19px}.cap{font-size:15px;font-weight:bold;letter-spacing:1.8px}.h{font-size:25px;font-weight:bold}.b{font-weight:bold}.sub{fill:#496076;font-size:17px}.ip{font-family:Consolas,monospace;font-size:18px}.white{fill:white}.wire{fill:none;stroke-width:3;stroke-linejoin:round}</style>
+<rect width="1280" height="784" rx="20" fill="#f2f6fa"/>
+<text x="48" y="48" class="cap" fill="#126360">QUEENSWORKS  /  IT SUPPORT LAB</text>
+<text x="48" y="96" style="font-size:38px;font-weight:bold">Two-site network architecture</text>
+<text x="1232" y="94" text-anchor="end" class="sub">Oracle VirtualBox  ·  4 virtual machines</text>
+<path d="M48 122H1232" stroke="#c6d4df"/>
+<rect x="440" y="148" width="400" height="80" rx="14" fill="#fff" stroke="#bccddb"/>
+<text x="640" y="180" text-anchor="middle" class="h">VirtualBox NAT</text>
+<text x="640" y="209" text-anchor="middle" class="ip">Gateway 10.0.2.2</text>
+<path d="M640 228V278" class="wire" stroke="#526980"/>
+<text x="657" y="260" class="ip">eth0 · 10.0.2.15/24</text>
+<rect x="395" y="278" width="490" height="94" rx="14" fill="#142f48"/>
+<text x="640" y="316" text-anchor="middle" class="h white">QW-RTR01</text>
+<text x="640" y="348" text-anchor="middle" class="white">IPv4 routing  ·  dnsmasq for DHCP and DNS</text><path d="M500 372V402H336V430" class="wire" stroke="#2259a1"/>
+<g transform="translate(48 430)">
+<rect width="576" height="298" rx="16" fill="white" stroke="#c7d6e2"/>
+<path d="M16 0H560Q576 0 576 16V64H0V16Q0 0 16 0" fill="#2259a1"/>
+<text x="24" y="41" class="h white">Jamaica</text>
+<text x="552" y="40" text-anchor="end" class="ip white">10.50.10.0/24</text>
+<text x="24" y="99" class="b">QW-Jamaica</text>
+<text x="552" y="99" text-anchor="end" class="ip">eth1 · 10.50.10.1</text>
+<text x="24" y="127" class="sub">Gateway, DHCP and DNS share the router address.</text>
+<path d="M24 146H552" stroke="#d8e3ec"/>
+<g stroke="#2259a1" stroke-width="2.5" fill="none"><rect x="26" y="169" width="36" height="23" rx="3"/><path d="M44 192V200M32 200H56"/></g>
+<text x="82" y="179" class="b">QW-JAM-PC01</text>
+<text x="82" y="204" class="sub">Windows 11 · DHCP lease</text>
+<text x="552" y="193" class="ip" text-anchor="end">10.50.10.192</text>
+<path d="M24 221H552" stroke="#d8e3ec"/>
+<g stroke="#2259a1" stroke-width="2" fill="none"><rect x="26" y="243" width="36" height="14" rx="3"/><rect x="26" y="261" width="36" height="14" rx="3"/><path d="M32 250h6M32 268h6"/></g>
+<text x="82" y="254" class="b">QW-WEB01</text><text x="82" y="279" class="sub">portal.queensworks.test</text><text x="552" y="266" class="ip" text-anchor="end">10.50.10.10</text></g><path d="M780 372V402H944V430" class="wire" stroke="#006e67"/>
+<g transform="translate(656 430)">
+<rect width="576" height="298" rx="16" fill="white" stroke="#c7d6e2"/>
+<path d="M16 0H560Q576 0 576 16V64H0V16Q0 0 16 0" fill="#006e67"/>
+<text x="24" y="41" class="h white">Long Island City</text>
+<text x="552" y="40" text-anchor="end" class="ip white">10.50.20.0/24</text>
+<text x="24" y="99" class="b">QW-LIC</text>
+<text x="552" y="99" text-anchor="end" class="ip">eth2 · 10.50.20.1</text>
+<text x="24" y="127" class="sub">Gateway, DHCP and DNS share the router address.</text>
+<path d="M24 146H552" stroke="#d8e3ec"/>
+<g stroke="#006e67" stroke-width="2.5" fill="none"><rect x="26" y="169" width="36" height="23" rx="3"/><path d="M44 192V200M32 200H56"/></g>
+<text x="82" y="179" class="b">QW-LIC-PC01</text>
+<text x="82" y="204" class="sub">Windows 11 · DHCP lease</text>
+<text x="552" y="193" class="ip" text-anchor="end">10.50.20.150</text>
+<path d="M24 221H552" stroke="#d8e3ec"/>
+<circle cx="44" cy="259" r="17" fill="#d7f5ed"/><path d="M35 259l6 6 12-13" class="wire" stroke="#006e67"/>
+<text x="82" y="254" class="b">Portal access verified</text><text x="82" y="279" class="sub">LIC reached QW-WEB01 through QW-RTR01.</text></g><text x="48" y="764" class="sub">Client addresses reflect the observed DHCP leases and may change.</text>
+<text x="1232" y="764" class="sub" text-anchor="end">Daniel Singh  /  December 2026</text></svg>

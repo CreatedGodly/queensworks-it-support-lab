@@ -1,0 +1,9 @@
+Issue Type,Issue key,Summary,Priority,Status,Resolution,Created,Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Custom field (Time to first response),Custom field (Time to resolution),Resolved
+[System] Incident,QW-1,Employee unable to complete MFA following mobile device replacement,High,Completed,Fixed,21/Dec/26 4:39 PM,,,,,,,3:39,23:39,22/Dec/26 12:01 AM
+[System] Incident,QW-2,LIC – Employee unable to access internal employee portal,High,Completed,Fixed,22/Dec/26 12:52 AM,QW-3,QW-4,QW-5,QW-6,QW-7,,4:00,24:00,22/Dec/26 2:20 AM
+[System] Incident,QW-3,LIC – Employee receiving DNS errors when accessing company resources,Medium,Completed,Fixed,22/Dec/26 12:54 AM,,,,,,QW-2,6:00,36:00,22/Dec/26 2:23 AM
+[System] Incident,QW-4,LIC – Employee unable to access internal and external websites,Medium,Work in progress,,22/Dec/26 12:55 AM,,,,,,QW-2,3:04,33:04,
+[System] Incident,QW-5,LIC – Web-based applications timing out during connection attempts,Medium,Work in progress,,22/Dec/26 12:56 AM,,,,,,QW-2,3:04,33:04,
+[System] Incident,QW-6,LIC – Internal employee portal inaccessible through company hostname,Medium,Completed,Fixed,22/Dec/26 12:56 AM,,,,,,QW-2,6:00,36:00,22/Dec/26 2:24 AM
+[System] Incident,QW-7,LIC – Employee reporting network connectivity issues despite active Ethernet connection,Medium,Work in progress,,22/Dec/26 12:57 AM,,,,,,QW-2,3:04,33:04,
+[System] Service request,QW-8,IAM - Employee Department Transfer and Access Modification,Medium,Resolved,Fixed,22/Dec/26 2:49 AM,,,,,,,12:00,48:00,22/Dec/26 3:04 AM

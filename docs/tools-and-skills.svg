@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Tools and skills demonstrated</title><desc id="desc">Four areas of practice and six verified accomplishments from the QueensWorks two-site IT support lab.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d34"/><stop offset="1" stop-color="#0c172b"/></linearGradient></defs>
+<rect width="1200" height="790" fill="url(#bg)"/><g font-family="Arial, Helvetica, sans-serif" fill="#f4f8ff"><text x="40" y="34" font-size="15" fill="#5ce2be" font-weight="700" text-anchor="start">QUEENSWORKS  /  FIELD NOTES</text>
+<text x="1160" y="34" font-size="15" fill="#adc1df" font-weight="700" text-anchor="end">FIG. 01</text>
+<text x="600" y="70" font-size="34" fill="white" font-weight="700" text-anchor="middle">Tools and skills demonstrated</text>
+<text x="600" y="107" font-size="19" fill="#c8d9f0" font-weight="400" text-anchor="middle">Oracle VirtualBox   /   4 virtual machines   /   2 office networks   /   8 Jira tickets</text>
+<rect x="40" y="146" width="268" height="203" rx="13" stroke="#55e4bb" stroke-width="1.5" fill="#55e4bb" fill-opacity=".08"/><path d="M56 230h236" stroke="#55e4bb" stroke-width="2"/><text x="56" y="177" font-size="15" fill="#55e4bb" font-weight="700" text-anchor="start">01 / NETWORKING</text>
+<text x="56" y="213" font-size="21" fill="white" font-weight="700" text-anchor="start">VirtualBox + dnsmasq</text>
+<text x="56" y="263" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Build two subnets</text>
+<text x="56" y="293" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Configure DHCP and DNS</text>
+<text x="56" y="323" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Trace lookup failures</text>
+<rect x="324" y="146" width="268" height="203" rx="13" stroke="#67c6ff" stroke-width="1.5" fill="#67c6ff" fill-opacity=".08"/><path d="M340 230h236" stroke="#67c6ff" stroke-width="2"/><text x="340" y="177" font-size="15" fill="#67c6ff" font-weight="700" text-anchor="start">02 / IDENTITY</text>
+<text x="340" y="213" font-size="21" fill="white" font-weight="700" text-anchor="start">Microsoft Entra ID</text>
+<text x="340" y="263" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Register MFA methods</text>
+<text x="340" y="293" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Update group access</text>
+<text x="340" y="323" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Review audit events</text>
+<rect x="608" y="146" width="268" height="203" rx="13" stroke="#c3a5ff" stroke-width="1.5" fill="#c3a5ff" fill-opacity=".08"/><path d="M624 230h236" stroke="#c3a5ff" stroke-width="2"/><text x="624" y="177" font-size="15" fill="#c3a5ff" font-weight="700" text-anchor="start">03 / SERVICE DESK</text>
+<text x="624" y="213" font-size="18" fill="white" font-weight="700" text-anchor="start">Jira Service Management</text>
+<text x="624" y="263" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Triage incidents</text>
+<text x="624" y="293" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Link related reports</text>
+<text x="624" y="323" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Track open work</text>
+<rect x="892" y="146" width="268" height="203" rx="13" stroke="#ffc36e" stroke-width="1.5" fill="#ffc36e" fill-opacity=".08"/><path d="M908 230h236" stroke="#ffc36e" stroke-width="2"/><text x="908" y="177" font-size="15" fill="#ffc36e" font-weight="700" text-anchor="start">04 / AUTOMATION</text>
+<text x="908" y="213" font-size="21" fill="white" font-weight="700" text-anchor="start">Python + VS Code</text>
+<text x="908" y="263" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Validate CSV fields</text>
+<text x="908" y="293" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Measure resolution time</text>
+<text x="908" y="323" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Generate Markdown</text>
+<path d="M40 382H1160" stroke="#7890ac"/><rect x="40" y="446" width="1120" height="316" rx="12" fill="#192a40" stroke="#465f78"/><text x="40" y="418" font-size="19" fill="#64e4c0" font-weight="700" text-anchor="start">Verified outcomes</text>
+<text x="226" y="418" font-size="19" fill="#e5edf9" font-weight="400" text-anchor="start">Portal access restored in LIC   /   Finance membership verified   /   5 of 8 tickets resolved</text>
+<g transform="translate(68 468)" fill="#ffcb71"><path d="M3 0h18v6q0 11-8 12v4h6v3H5v-3h6v-4Q3 17 3 6Z"/><path d="M4 3H0q0 10 7 10M20 3h4q0 10-7 10" stroke="#ffcb71" fill="none" stroke-width="2"/></g><text x="106" y="489" font-size="23" fill="white" font-weight="700" text-anchor="start">Key accomplishments</text>
+<text x="68" y="527" font-size="20" fill="#64e4c0" font-weight="700" text-anchor="start">01  Virtual infrastructure</text>
+<text x="68" y="551" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Connected two Windows 11 clients, a router</text>
+<text x="68" y="573" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">and an internal web server across two sites.</text>
+<text x="626" y="527" font-size="20" fill="#64e4c0" font-weight="700" text-anchor="start">02  DHCP and DNS</text>
+<text x="626" y="551" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Corrected the LIC resolver in DHCP option 6.</text>
+<text x="626" y="573" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Verified the portal from the affected client.</text>
+<text x="68" y="610" font-size="20" fill="#64e4c0" font-weight="700" text-anchor="start">03  Identity and access</text>
+<text x="68" y="634" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Moved an employee from Operations to Finance.</text>
+<text x="68" y="656" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Confirmed both changes in Entra audit logs.</text>
+<text x="626" y="610" font-size="20" fill="#64e4c0" font-weight="700" text-anchor="start">04  Incident correlation</text>
+<text x="626" y="634" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Linked six reports from Long Island City.</text>
+<text x="626" y="656" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Kept three open for further investigation.</text>
+<text x="68" y="693" font-size="20" fill="#64e4c0" font-weight="700" text-anchor="start">05  Service desk reporting</text>
+<text x="68" y="717" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Processed eight Jira records with Python.</text>
+<text x="68" y="739" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Calculated a median resolution time of 1 h 28 min.</text>
+<text x="626" y="693" font-size="20" fill="#64e4c0" font-weight="700" text-anchor="start">06  Knowledge management</text>
+<text x="626" y="717" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">Wrote three guides for MFA recovery, DNS repair</text>
+<text x="626" y="739" font-size="18" fill="#e5edf9" font-weight="400" text-anchor="start">and multi-site incident investigation.</text>
+</g></svg>
