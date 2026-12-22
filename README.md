@@ -32,8 +32,8 @@ The router provides DNS and DHCP on both internal networks. Hosting the portal i
 | --- | --- |
 | QW-2, QW-3, QW-6 · Portal and DNS | Corrected DHCP option 6 for LIC. The client resolved the portal through its default DNS server and loaded QW-WEB01. |
 | QW-4, QW-5, QW-7 · Connectivity | Linked the reports, documented the remaining timeout and defined a separate recovery check for each ticket. |
-| QW-1 · MFA recovery | Recorded a phone replacement incident as fixed and wrote a recovery guide with identity checks and escalation criteria. |
-| QW-8 · Department transfer | Removed Operations membership, added Finance and retained company-wide access. Verified both membership changes in Entra audit logs. |
+| QW-1 · MFA recovery | Re-registered an authenticator after a simulated phone replacement. The sign-in log showed a previously satisfied MFA requirement, so a fresh challenge remains unverified. |
+| QW-8 · Department transfer | Removed Operations membership, added Finance and retained company-wide access. Verified both changes in Entra audit logs. The simulated approval remained pending in Jira. |
 
 ## Reproduce the report
 
@@ -66,4 +66,4 @@ The resolution rate counts tickets. It does not measure SLA compliance. Six rela
 
 Built and documented by **Daniel Singh** · IT Support Technician based in Queens, NY
 
-- [LinkedIn](https://www.linkedin.com/in/daniel-singh-07566538b/)
+- [LinkedIn](https://www.linkedin.com/in/danielsinghh/)
